@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title> Student results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 > Student Result Calculator 🏫</h1>
+    <div class="container">
+    <div class="form-section" style="padding-right: 45px;">
+        <h3> Student Info</h3> 
+        <input type="text" id="fname" placeholder="First Name" required/> 
+        <input type="text" id="lname" placeholder="Last Name" required/> 
+        <input type="email" id="email" placeholder="Email" required/> 
+        <input type="tel" id="phone" placeholder=" Phone Number" required/> 
+    </div>
+    <div class="form-section" style="padding-right: 45px;">
+        <h3> Student Marks (Out of 100)</h3> 
+        <input type="number" id="math" placeholder="Math marks" required/> 
+        <input type="number" id="science" placeholder="Science marks" required/> 
+        <input type="number" id="english" placeholder="English marks" required/> 
+    </div>
+</div>
+    </body>
+    <button onclick="calculateResult ()"> Show results</button>
+
+      <div id="result"></div>
+    <script src="main.js"> </script>
+</body>
+</html>

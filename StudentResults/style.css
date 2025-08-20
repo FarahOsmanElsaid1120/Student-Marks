@@ -1,0 +1,83 @@
+body{
+    background-image: url("https://edexec.co.uk/wp-content/uploads/2023/01/iStock-1328668867-678x381.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h3 {
+text-align: center;
+color:rgb(2, 10, 66);
+background-color: white;
+}
+
+h1{
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.form-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width:300px
+}
+.form-section h3{
+    text-align: center;
+color:rgb(5, 21, 141);
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"] {
+width: 100%;
+padding: 10px 0;
+margin: 10px 0;
+border-radius: 5px;
+border: 1px solid #ccc;
+padding-left: 10px;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 25px;
+    background-color:rgb(1, 6, 43) ;
+    color: white;
+    border: none;
+    border-radius:20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+button:hover{
+    background-color:rgb(4, 17, 121) ;;
+}
+
+#result{
+    background-color: #e3f2fd;
+    border-left: 6px solid rgb(4, 17, 121);
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    font-size: 16px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+#result h3{
+    color:rgb(5, 25, 170) ;
+}
+
